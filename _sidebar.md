@@ -18,6 +18,7 @@
 - [עורך ביקור](app/visit-editor.md)
 - [יומן תורים](app/calendar.md)
 - [מסמכים](app/documents.md)
+- [יצירת תבנית אישית עם AI](app/ai-templates.md)
 - [ניהול כספי](app/finance.md)
 - [חוות דעת](app/opinions.md)
 - [יומן אישי ופתקים](app/journal.md)
